@@ -6,6 +6,11 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.7.9] - 2026-12-28
+
+### Changed
+- The French word list no longer has PFFT, a word with no vowel.
+
 ## [1.7.8] - 2026-12-16
 
 ### Changed
